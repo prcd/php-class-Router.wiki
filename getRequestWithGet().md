@@ -22,3 +22,8 @@ The string that was used in the regex comparision and include any GET variables.
 # Exceptions
 
 none
+
+
+# Notes
+
+The included GET variables will not include the original string that was passed through as a GET variable.
