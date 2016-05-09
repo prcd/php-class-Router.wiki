@@ -1,4 +1,4 @@
 [__construct()](__construct())  
-[setGetKey()](setGetKey())  
 [setCaseSensitive()](setCaseSensitive())  
+[setGetKey()](setGetKey())  
 [process()](process())  
