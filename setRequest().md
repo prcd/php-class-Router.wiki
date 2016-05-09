@@ -1,7 +1,7 @@
 *v1.1.0*
 
 ```php
-$Router->etRequest($key, $value);
+$Router->setRequest($key, $value);
 ```
 
 # Inputs
