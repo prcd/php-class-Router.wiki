@@ -8,6 +8,7 @@ $Router->setReturnStringModifier($pre, $post);
 
 `$pre` *optional*
 * `null` or string, a string to add to the beggining of the returned string from [process()](process())
+
 `$post` *optional*
 * `null` or string, a string to add to the end of the returned string from [process()](process())
 
