@@ -5,5 +5,6 @@
 [setCaseSensitive()](setCaseSensitive())  
 [setGetKey()](setGetKey())  
 [setReturnStringModifier()](setReturnStringModifier())  
+[setRequest()](setRequest())  
 [setRoutes()](setRoutes())  
 [process()](process())  
