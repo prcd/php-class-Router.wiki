@@ -1,5 +1,6 @@
 [__construct()](__construct())  
 [getRequestString()](getRequestString())  
+[getRequestWithGet()](getRequestWithGet())  
 [setCaseSensitive()](setCaseSensitive())  
 [setGetKey()](setGetKey())  
 [setReturnStringModifier()](setReturnStringModifier())  
