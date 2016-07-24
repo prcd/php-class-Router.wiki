@@ -6,7 +6,7 @@ $Router->setGetKey($get_key);
 
 # Inputs
 
-`$get_key` *requires*
+`$get_key` *required*
 * The GET key which will contain the string to compare
 
 
