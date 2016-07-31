@@ -1,4 +1,5 @@
 [__construct()](__construct())  
+[clearRequest()](clearRequest())  
 [getRequest()](getRequest())  
 [getRequestString()](getRequestString())  
 [getRequestWithGet()](getRequestWithGet())  
