@@ -11,7 +11,7 @@ none
 
 # Description
 
-Clears all data associated with a request, esentially allowing a new request to be made.
+Clears all request related data, bringing the class back to its state before process() was called.
 
 
 # Returns
