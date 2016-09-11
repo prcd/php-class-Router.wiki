@@ -1,3 +1,3 @@
 # Welcome to the php-class-Router wiki!
 
-Use the links of the right to get info on available methods.
+Use the menu to get info on available methods.
